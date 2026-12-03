@@ -1,0 +1,8 @@
+
+Flask
+gunicorn
+numpy
+Pillow
+pytesseract
+requests
+scipy
